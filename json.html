@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JSON Example</title>
+
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      background:#111;
+      color:white;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+    }
+
+    .card{
+      background:#222;
+      padding:20px;
+      border-radius:12px;
+      width:300px;
+      box-shadow:0 0 10px rgba(0,0,0,0.5);
+    }
+
+    h2{
+      text-align:center;
+      color:cyan;
+    }
+
+    p{
+      margin:10px 0;
+    }
+
+    button{
+      width:100%;
+      padding:10px;
+      border:none;
+      background:cyan;
+      color:black;
+      font-weight:bold;
+      border-radius:8px;
+      cursor:pointer;
+    }
+
+    button:hover{
+      background:white;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h2>User Data</h2>
+
+    <p id="name"></p>
+    <p id="age"></p>
+    <p id="skill"></p>
+
+    <button onclick="showData()">Load JSON Data</button>
+  </div>
+
+  <script>
+    // JSON Data
+    const user = {
+      "name": "Ahsan",
+      "age": 13,
+      "skill": "Coding learning from codingal"
+    };
+
+    // Function
+    function showData() {
+      document.getElementById("name").innerHTML =
+        "Name: " + user.name;
+
+      document.getElementById("age").innerHTML =
+        "Age: " + user.age;
+
+      document.getElementById("skill").innerHTML =
+        "Skill: " + user.skill;
+    }
+  </script>
+
+</body>
+</html>
